@@ -2,7 +2,7 @@
 
 ## 当前状态
 
-- **阶段**: 🌱 Novice
+- **阶段**: Novice
 - **开始日期**: 2025-02-02
 - **总学习时长**: 0.5 小时
 - **完成比例**: 5%
@@ -14,10 +14,10 @@
 **学习时长**: 30 分钟
 
 **完成内容**:
-- ✅ 创建学习项目结构
-- ✅ 学习基础元字符：`.`、`*`、`+`、`?`
-- ✅ 完成 RegexOne Lesson 1-3
-- ✅ 理解转义字符的使用
+- 创建学习项目结构
+- 学习基础元字符：`.`、`*`、`+`、`?`
+- 完成 RegexOne Lesson 1-3
+- 理解转义字符的使用
 
 **关键收获**:
 - `.` 匹配任意单个字符（除换行符）
@@ -54,7 +54,7 @@
 
 ## 阶段里程碑
 
-### 🌱 Novice (进行中)
+### Novice (进行中)
 
 - [ ] 完成基础元字符学习
 - [ ] 掌握字符类和锚点
@@ -64,7 +64,7 @@
 
 ---
 
-### 🌿 Beginner (未开始)
+### Beginner (未开始)
 
 - [ ] 掌握分组和捕获
 - [ ] 理解零宽断言
@@ -72,7 +72,7 @@
 
 ---
 
-### 🌳 Intermediate (未开始)
+### Intermediate (未开始)
 
 - [ ] 完成日志分析项目
 - [ ] 理解性能优化
@@ -101,7 +101,7 @@
 
 ### 2025-02-02 - Initial Review
 **Reviewer**: Claude (review-learning skill)
-**Timeline**: ⚠️ Behind schedule (0.5h / 7h expected for Novice stage)
+**Timeline**: Behind schedule (0.5h / 7h expected for Novice stage)
 **Milestones**: 2/5 Novice tasks complete
 **Key Finding**: Good start with basic metacharacters, but need to complete character classes to unlock progress
 **Action**: Focus on character classes this week to stay on track

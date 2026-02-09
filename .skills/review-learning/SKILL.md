@@ -56,12 +56,12 @@ digraph review_trigger {
 ## Timeline Assessment
 - Expected: Novice stage complete by 2025-02-09 (1 week)
 - Current: 5% complete, 0.5 hours invested
-- Status: ⚠️ Behind schedule (need 2+ hours/day to catch up)
+- Status: Behind schedule (need 2+ hours/day to catch up)
 
 ## Milestone Evaluation
-- ✅ Completed: 3/10 Novice milestones
-- ❌ Missing: Character classes, anchors, email matching
-- 🎯 Next priority: Complete character classes (blocks all next steps)
+- Completed: 3/10 Novice milestones
+- Missing: Character classes, anchors, email matching
+- Next priority: Complete character classes (blocks all next steps)
 
 ## Learning Patterns
 - Frequency: One 30-minute session (needs daily practice)
@@ -83,6 +83,8 @@ digraph review_trigger {
 | **Time Investment** | Hours vs expectations | progress.md time tracking |
 | **Learning Patterns** | Frequency, focus, gaps | progress.md log entries |
 | **Resource Usage** | Tools referenced vs used | resources.md, notes content |
+| **Flashcards** | Cards created, mastery level | flashcards/*.md |
+| **Spaced Repetition** | Review completion rate, overdue items | reviews/spaced-repetition.md |
 | **Blockers** | Missing prerequisites | README.md dependencies in milestones |
 
 ## Implementation
@@ -90,10 +92,12 @@ digraph review_trigger {
 ### Step 1: Read Core Files (Always)
 
 ```bash
-# Use Read tool for these 3 files first
-[learning-item]/README.md      # Goals, milestones, roadmap
-[learning-item]/progress.md     # Time tracking, completion status
-[learning-item]/notes/*.md      # Learning evidence, patterns
+# Use Read tool for these files first
+[learning-item]/README.md              # Goals, milestones, roadmap
+[learning-item]/progress.md             # Time tracking, completion status
+[learning-item]/notes/*.md              # Learning evidence, patterns
+[learning-item]/reviews/spaced-repetition.md  # Spaced repetition status
+[learning-item]/flashcards/*.md         # Flashcard mastery data
 ```
 
 ### Step 2: Timeline Assessment
@@ -117,17 +121,17 @@ Status: Behind (need 6.5 hours in remaining days)
 ### Step 3: Milestone Evaluation
 
 **Check each milestone in current stage:**
-- Mark ✅ for completed checklist items in README.md
-- Mark ❌ for incomplete items
+- Mark for completed checklist items in README.md
+- Mark for incomplete items
 - Identify **blocking items** (prerequisites for next steps)
 
 **Example:**
 ```markdown
-### 🌱 Novice Milestones
-- ✅ Explain basic concepts
-- ✅ List 10+ metacharacters
-- ❌ Complete environment configuration (NOT DONE)
-- ❌ Run first example (BLOCKED by env config)
+### Novice Milestones
+- Explain basic concepts
+- List 10+ metacharacters
+- Complete environment configuration (NOT DONE)
+- Run first example (BLOCKED by env config)
 ```
 
 ### Step 4: Pattern Recognition
@@ -152,25 +156,25 @@ Recommendation: Daily 20-minute sessions better than weekly 2-hour sessions
 ### Step 5: Generate Recommendations
 
 **Prioritize by impact:**
-1. **🚨 Critical** - Blocks all progress (e.g., environment not set up)
-2. **⚠️ Important** - Slows progress significantly (e.g., missing foundation)
-3. **💡 Suggestion** - Optimizes learning (e.g., add practice)
+1. ** Critical** - Blocks all progress (e.g., environment not set up)
+2. ** Important** - Slows progress significantly (e.g., missing foundation)
+3. ** Suggestion** - Optimizes learning (e.g., add practice)
 
 **Format:**
 ```markdown
 ## Action Plan (Priority Order)
 
-### 🚨 Critical (Complete Today)
+### Critical (Complete Today)
 1. Set up environment (blocks all next steps)
    - Run: [specific command]
    - Verify: [how to confirm it works]
 
-### ⚠️ Important (This Week)
+### Important (This Week)
 2. Complete character class module
    - Time needed: 1 hour
    - Resources: [link to section]
 
-### 💡 Suggestions (Ongoing)
+### Suggestions (Ongoing)
 3. Add daily practice sessions
    - Current: 30 min once/week
    - Recommended: 20 min daily
@@ -186,7 +190,7 @@ Recommendation: Daily 20-minute sessions better than weekly 2-hour sessions
 
 ### 2025-02-09 - Weekly Review
 **Reviewer**: Claude (review-learning skill)
-**Timeline**: ⚠️ Behind schedule (0.5h / 7h expected)
+**Timeline**: Behind schedule (0.5h / 7h expected)
 **Milestones**: 3/10 Novice tasks complete
 **Key Finding**: Environment setup not complete, blocking progress
 **Action**: Set up environment today, then complete character classes

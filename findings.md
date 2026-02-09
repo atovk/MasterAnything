@@ -50,7 +50,7 @@
 ## Skill Test Results
 
 ### new-learning Skill
-**Status**: ✓ Functional
+**Status**: Functional
 **Test**: Created test-learning-item successfully
 **What works**:
 - Creates complete directory structure (notes/, projects/, resources/)
@@ -69,7 +69,7 @@
 - Add option to skip user questions for automated/scripted usage
 
 ### study Skill
-**Status**: ✓ Well-designed
+**Status**: Well-designed
 **Test**: Simulated study session with regular-expressions
 **What works**:
 - Clear 3-phase workflow (start, during, end)
@@ -90,7 +90,7 @@
 - Add specific prompts for different learning styles
 
 ### review-learning Skill
-**Status**: ✓ Excellent
+**Status**: Excellent
 **Test**: Performed actual review of regular-expressions learning item
 **What works**:
 - Comprehensive review framework with clear steps

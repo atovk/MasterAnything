@@ -66,10 +66,10 @@
 ## Test Results
 | Test | Input | Expected | Actual | Status |
 |------|-------|----------|--------|--------|
-| new-learning | test-learning-item | Create directory structure | ✓ Success | Pass |
-| study | regular-expressions | Simulate session workflow | ✓ Success | Pass |
-| review-learning | regular-expressions | Generate review | ✓ Success | Pass |
-| Skill structure | .skills/ directory | Auto-discover skills | ✗ Not discovered | Fail* |
+| new-learning | test-learning-item | Create directory structure | Success | Pass |
+| study | regular-expressions | Simulate session workflow | Success | Pass |
+| review-learning | regular-expressions | Generate review | Success | Pass |
+| Skill structure | .skills/ directory | Auto-discover skills | Not discovered | Fail* |
 
 *Fail is expected - skills must be in global directory for auto-discovery
 
@@ -83,7 +83,7 @@
 |----------|--------|
 | Where am I? | Phase 5 - Delivery (Complete) |
 | Where am I going? | All phases complete - ready for delivery |
-| What's the goal? | Review, test, and improve all skills in .skills directory ✅ |
+| What's the goal? | Review, test, and improve all skills in .skills directory |
 | What have I learned? | See findings.md - All skills tested and improved |
 | What have I done? | Successfully reviewed, tested, and improved all 3 skills |
 

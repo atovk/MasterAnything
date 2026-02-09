@@ -8,7 +8,7 @@ description: 创建新的学习项目并初始化完整的学习目录结构。U
 ## 任务列表
 
 1. 验证学习项名称并检查目录冲突
-2. 创建目录结构（notes, projects, resources）
+2. 创建目录结构（notes, projects, resources, flashcards, reviews）
 3. 复制并初始化 README.md（从模板生成）
 4. 创建 progress.md 进度追踪文件
 5. 创建初始笔记文件 notes/00-overview.md
@@ -59,7 +59,7 @@ fi
 ### 步骤 2: 创建目录
 
 ```bash
-mkdir -p [学习项名称]/{notes,projects,resources}
+mkdir -p [学习项名称]/{notes,projects,resources,flashcards,reviews}
 ```
 
 **如果失败：**
@@ -92,7 +92,7 @@ fi
 ### 步骤 4-6: 创建辅助文件
 
 **progress.md 内容：**
-- 当前阶段：🌱 Novice
+- 当前阶段： Novice
 - 开始日期：今天
 - 总时长：0 小时
 - 完成比例：0%
@@ -110,6 +110,11 @@ fi
 - 文档/教程分类模板
 - 社区分类模板
 - 工具分类模板
+
+**reviews/spaced-repetition.md 内容：**
+- 间隔重复追踪表（参考模板 `_templates/SPACED_REPETITION.md`）
+- 初始化复习时间表
+- 学习记录索引
 
 ### 步骤 7: 个性化学习计划
 
@@ -151,7 +156,7 @@ fi
 | 学习项 | 当前阶段 | 开始日期 | 最近更新 | 进度 |
 | ------ | -------- | -------- | -------- | ---- |
 | [现有项目...]
-| [新项目名称](./[新项目名称]/) | 🌱 Novice | YYYY-MM-DD | YYYY-MM-DD | 0% |
+| [新项目名称](./[新项目名称]/) | Novice | YYYY-MM-DD | YYYY-MM-DD | 0% |
 | _[添加新项目]_ | - | - | - | - |
 ```
 
@@ -197,28 +202,31 @@ fi
 ## 示例输出
 
 ```
-✓ 验证名称：python-basics
-✓ 创建目录结构
-✓ 初始化 README.md
-✓ 创建 progress.md
-✓ 创建 notes/00-overview.md
-✓ 创建 resources/learning-resources.md
-✓ 更新主 README.md
+ 验证名称：python-basics
+ 创建目录结构
+ 初始化 README.md
+ 创建 progress.md
+ 创建 notes/00-overview.md
+ 创建 resources/learning-resources.md
+ 更新主 README.md
 
-📁 创建的学习项目结构：
+ 创建的学习项目结构：
 python-basics/
 ├── README.md
 ├── progress.md
 ├── notes/
-│   └── 00-overview.md
+│ └── 00-overview.md
 ├── projects/
-└── resources/
-    └── learning-resources.md
+├── resources/
+│ └── learning-resources.md
+├── flashcards/
+└── reviews/
+    └── spaced-repetition.md
 
-📚 首周学习建议：
+ 首周学习建议：
 - 建议学习时长：每周 5-7 小时
 - 第一个任务：完成 Python 环境搭建
 - 推荐资源：Python 官方教程
 
-🎯 下一步：使用 /study python-basics 开始学习
+ 下一步：使用 /study python-basics 开始学习
 ```
