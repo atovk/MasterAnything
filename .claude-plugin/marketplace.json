@@ -1,0 +1,26 @@
+{
+    "name": "atovk-MasterAnything",
+    "description": "系统化学习任何领域到 Master 级别的知识管理插件。融合费曼技巧、康奈尔笔记法、艾宾浩斯间隔重复、闪卡记忆法等科学学习方法。",
+    "owner": {
+        "name": "atovk",
+        "email": ""
+    },
+    "metadata": {
+        "description": "MasterAnything - 系统化学习框架，帮助用户通过 Claude Code 将任何领域从零基础提升到精通水平",
+        "version": "1.0.0",
+        "pluginRoot": "./plugins"
+    },
+    "plugins": [
+        {
+            "name": "master-anything",
+            "source": "./plugins/master-anything",
+            "description": "系统化学习管理插件：包含创建学习项目、学习会话管理、进度评估、每日间隔复习等完整学习工作流",
+            "version": "1.0.0",
+            "category": "productivity",
+            "author": {
+                "name": "atovk"
+            },
+            "homepage": "https://github.com/atovk/MasterAnything"
+        }
+    ]
+}

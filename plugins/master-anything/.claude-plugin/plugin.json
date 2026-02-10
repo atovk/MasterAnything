@@ -1,0 +1,8 @@
+{
+    "name": "master-anything",
+    "description": "系统化学习管理插件：融合费曼技巧、康奈尔笔记法、艾宾浩斯间隔重复等科学学习方法，通过 Claude AI 辅助实现从零到精通的学习路径",
+    "version": "1.0.0",
+    "author": {
+        "name": "atovk"
+    }
+}
