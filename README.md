@@ -111,6 +111,8 @@ cp _templates/LEARNING_ITEM.md [学习项名称]/README.md
 | 学习项 | 当前阶段 | 开始日期 | 最近更新 | 进度 |
 | ------ | -------- | -------- | -------- | ---- |
 | [Regular Expressions](./regular-expressions/) | Novice | 2025-02-02 | 2025-02-02 | 5% |
+| [每日小知识](./daily-tips/) | Novice | 2026-02-11 | 2026-02-11 | 0% |
+| [路亚钓鱼](./how-to-lure-fishing/) | Novice | 2026-02-11 | 2026-02-11 | 0% |
 | _[添加新项目]_ | - | - | - | - |
 
 > 使用 `/new-learning [主题]` 命令创建新的学习项目
