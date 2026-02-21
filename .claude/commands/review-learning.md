@@ -31,11 +31,11 @@
 
 ```bash
 # 读取以下文件
-$ARGUMENTS/README.md              # 目标、里程碑、路线图
-$ARGUMENTS/progress.md             # 时间追踪、完成状态
-$ARGUMENTS/notes/*.md              # 学习证据、模式
-$ARGUMENTS/reviews/spaced-repetition.md  # 间隔重复状态
-$ARGUMENTS/flashcards/*.md         # 闪卡掌握数据
+studies/$ARGUMENTS/README.md              # 目标、里程碑、路线图
+studies/$ARGUMENTS/progress.md             # 时间追踪、完成状态
+studies/$ARGUMENTS/notes/*.md              # 学习证据、模式
+studies/$ARGUMENTS/reviews/spaced-repetition.md  # 间隔重复状态
+studies/$ARGUMENTS/flashcards/*.md         # 闪卡掌握数据
 ```
 
 ### 步骤 2: 时间线评估

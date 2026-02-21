@@ -55,11 +55,13 @@ MasterAnything 是一个系统化学习框架，帮助用户将任何领域从�
 
 ### 进度更新规范
 
-1. **每次会话结束** 必须更新 `progress.md`
+> **注意：** 所有学习项目录统一存放在 `studies/` 目录下，如 `studies/regular-expressions/`。
+
+1. **每次会话结束** 必须更新 `studies/[学习项]/progress.md`
 2. **记录格式** 包含：学习时长、完成内容、关键收获、待解决问题、下次计划
 3. **阶段里程碑** 达成后更新 README.md 的进度表
 4. **闪卡生成** 学习会话结束时自动从笔记提取知识点生成闪卡
-5. **间隔重复** 记录新学习内容到 `reviews/spaced-repetition.md`
+5. **间隔重复** 记录新学习内容到 `studies/[学习项]/reviews/spaced-repetition.md`
 
 ### 文件命名规范
 

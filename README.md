@@ -30,14 +30,15 @@ MasterAnything/
 │   ├── FLASHCARD_DECK.md  # 闪卡卡组模板
 │   ├── SPACED_REPETITION.md # 间隔重复追踪模板
 │   └── MIND_MAP_NOTE.md   # 思维导图模板
-└── [学习项目名]/           # 各个学习领域
-    ├── README.md          # 学习项概览与路线图
-    ├── progress.md        # 学习进度追踪
-    ├── notes/             # 学习笔记（含康奈尔笔记）
-    ├── projects/          # 实践项目
-    ├── resources/         # 学习资源链接
-    ├── flashcards/        # 闪卡卡组
-    └── reviews/           # 间隔重复复习记录
+└── studies/               # 学习内容根目录
+    └── [学习项目名]/       # 各个学习领域
+        ├── README.md      # 学习项概览与路线图
+        ├── progress.md    # 学习进度追踪
+        ├── notes/         # 学习笔记（含康奈尔笔记）
+        ├── projects/      # 实践项目
+        ├── resources/     # 学习资源链接
+        ├── flashcards/    # 闪卡卡组
+        └── reviews/       # 间隔重复复习记录
 ```
 
 ## 学习方法论
@@ -83,16 +84,16 @@ Claude 会自动：
 **方式 2: 手动创建**
 ```bash
 # 创建目录
-mkdir -p [学习项名称]/{notes,projects,resources}
+mkdir -p studies/[学习项名称]/notes studies/[学习项名称]/projects studies/[学习项名称]/resources
 
 # 复制模板
-cp _templates/LEARNING_ITEM.md [学习项名称]/README.md
+cp _templates/LEARNING_ITEM.md studies/[学习项名称]/README.md
 
 # 编辑模板，替换占位符
 ```
 
 **方式 3: 查看示例**
-参考 `regular-expressions/` 目录中的完整示例
+参考 `studies/regular-expressions/` 目录中的完整示例
 
 ### 学习阶段定义
 
@@ -110,9 +111,9 @@ cp _templates/LEARNING_ITEM.md [学习项名称]/README.md
 
 | 学习项 | 当前阶段 | 开始日期 | 最近更新 | 进度 |
 | ------ | -------- | -------- | -------- | ---- |
-| [Regular Expressions](./regular-expressions/) | Novice | 2025-02-02 | 2025-02-02 | 5% |
-| [每日小知识](./daily-tips/) | Novice | 2026-02-11 | 2026-02-11 | 0% |
-| [路亚钓鱼](./how-to-lure-fishing/) | Novice | 2026-02-11 | 2026-02-11 | 0% |
+| [Regular Expressions](./studies/regular-expressions/) | Novice | 2025-02-02 | 2025-02-02 | 5% |
+| [每日小知识](./studies/daily-tips/) | Novice | 2026-02-11 | 2026-02-11 | 0% |
+| [路亚钓鱼](./studies/how-to-lure-fishing/) | Novice | 2026-02-11 | 2026-02-11 | 0% |
 | _[添加新项目]_ | - | - | - | - |
 
 > 使用 `/new-learning [主题]` 命令创建新的学习项目

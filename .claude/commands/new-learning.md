@@ -38,7 +38,7 @@ fi
 **目录冲突检查：**
 ```bash
 # 检查目录是否已存在
-ls -d $ARGUMENTS 2>/dev/null
+ls -d studies/$ARGUMENTS 2>/dev/null
 
 # 如已存在，执行以下操作：
 if [ $? -eq 0 ]; then
@@ -58,10 +58,11 @@ fi
 ### 步骤 2: 创建目录
 
 ```bash
-mkdir -p $ARGUMENTS/notes $ARGUMENTS/projects $ARGUMENTS/resources $ARGUMENTS/flashcards $ARGUMENTS/reviews
+mkdir -p studies/$ARGUMENTS/notes studies/$ARGUMENTS/projects studies/$ARGUMENTS/resources studies/$ARGUMENTS/flashcards studies/$ARGUMENTS/reviews
 ```
 
 > ⚠️ **注意：不要使用花括号展开语法 `{a,b,c}`**，Claude Code 执行命令时不会进行 shell brace expansion，会导致创建出名为 `{notes,projects,resources,flashcards,reviews}` 的错误目录。
+> 学习项目录统一放在 `studies/` 目录下。
 
 **如果失败：**
 - 检查父目录权限
@@ -75,7 +76,7 @@ mkdir -p $ARGUMENTS/notes $ARGUMENTS/projects $ARGUMENTS/resources $ARGUMENTS/fl
 3. 替换占位符：
    - `[学习项名称]` → 实际名称（$ARGUMENTS）
    - `YYYY-MM-DD` → 今天日期
-4. 创建 `$ARGUMENTS/README.md`
+4. 创建 `studies/$ARGUMENTS/README.md`
 
 **如果模板不存在：**
 ```bash
@@ -145,7 +146,7 @@ fi
 | 学习项 | 当前阶段 | 开始日期 | 最近更新 | 进度 |
 | ------ | -------- | -------- | -------- | ---- |
 | [现有项目...]
-| [$ARGUMENTS](./$ARGUMENTS/) | Novice | YYYY-MM-DD | YYYY-MM-DD | 0% |
+| [$ARGUMENTS](./studies/$ARGUMENTS/) | Novice | YYYY-MM-DD | YYYY-MM-DD | 0% |
 | _[添加新项目]_ | - | - | - | - |
 ```
 
@@ -165,7 +166,7 @@ fi
 
 1. **显示创建的目录结构**
    ```bash
-   tree $ARGUMENTS 2>/dev/null || ls -R $ARGUMENTS
+   tree studies/$ARGUMENTS 2>/dev/null || ls -R studies/$ARGUMENTS
    ```
 
 2. **提供首周学习建议**
@@ -176,6 +177,8 @@ fi
 3. **询问下一步**
    - 是否需要立即开始第一个学习任务？
    - 可使用 `/study $ARGUMENTS` 开始
+
+> **注意：** 用户在命令中只需提供学习项名称（如 `python-basics`），无需加 `studies/` 前缀。系统会自动在 `studies/` 目录下操作。
 
 ## 错误恢复
 

@@ -39,7 +39,7 @@ fi
 **目录冲突检查：**
 ```bash
 # 检查目录是否已存在
-ls -d [学习项名称] 2>/dev/null
+ls -d studies/[学习项名称] 2>/dev/null
 
 # 如已存在，执行以下操作：
 if [ $? -eq 0 ]; then
@@ -59,7 +59,7 @@ fi
 ### 步骤 2: 创建目录
 
 ```bash
-mkdir -p [学习项名称]/{notes,projects,resources,flashcards,reviews}
+mkdir -p studies/[学习项名称]/{notes,projects,resources,flashcards,reviews}
 ```
 
 **如果失败：**
@@ -74,7 +74,7 @@ mkdir -p [学习项名称]/{notes,projects,resources,flashcards,reviews}
 3. 替换占位符：
    - `[学习项名称]` → 实际名称
    - `YYYY-MM-DD` → 今天日期
-4. 使用 Write 工具创建 `[学习项名称]/README.md`
+4. 使用 Write 工具创建 `studies/[学习项名称]/README.md`
 
 **如果模板不存在：**
 ```bash
@@ -156,7 +156,7 @@ fi
 | 学习项 | 当前阶段 | 开始日期 | 最近更新 | 进度 |
 | ------ | -------- | -------- | -------- | ---- |
 | [现有项目...]
-| [新项目名称](./[新项目名称]/) | Novice | YYYY-MM-DD | YYYY-MM-DD | 0% |
+| [新项目名称](./studies/[新项目名称]/) | Novice | YYYY-MM-DD | YYYY-MM-DD | 0% |
 | _[添加新项目]_ | - | - | - | - |
 ```
 
@@ -176,7 +176,7 @@ fi
 
 1. **显示创建的目录结构**
    ```bash
-   tree [学习项名称] 2>/dev/null || ls -R [学习项名称]
+   tree studies/[学习项名称] 2>/dev/null || ls -R studies/[学习项名称]
    ```
 
 2. **提供首周学习建议**
@@ -211,7 +211,7 @@ fi
  更新主 README.md
 
  创建的学习项目结构：
-python-basics/
+studies/python-basics/
 ├── README.md
 ├── progress.md
 ├── notes/

@@ -27,20 +27,20 @@
 **验证检查：**
 ```bash
 # 检查学习项目录是否存在
-if [ ! -d "$ARGUMENTS" ]; then
+if [ ! -d "studies/$ARGUMENTS" ]; then
     echo "错误：学习项不存在"
     echo "请使用 /new-learning $ARGUMENTS 创建新的学习项"
     # 提供选项：
-    # 1. 列出现有学习项
+    # 1. 列出现有学习项（ls studies/）
     # 2. 创建新学习项
     # 3. 取消操作
 fi
 ```
 
 **读取状态文件：**
-1. 读取 `$ARGUMENTS/progress.md` - 了解当前进度
-2. 读取 `$ARGUMENTS/README.md` - 了解当前阶段和路线图
-3. 列出 `$ARGUMENTS/notes/` 目录 - 查看已有笔记
+1. 读取 `studies/$ARGUMENTS/progress.md` - 了解当前进度
+2. 读取 `studies/$ARGUMENTS/README.md` - 了解当前阶段和路线图
+3. 列出 `studies/$ARGUMENTS/notes/` 目录 - 查看已有笔记
 
 **显示当前状态：**
 ```
@@ -244,7 +244,7 @@ projects/
 1. 分析本次学习的概念和笔记
 2. 提取 3-5 个核心知识点
 3. 为每个知识点创建正面（问题）和反面（答案）
-4. 保存到 `$ARGUMENTS/flashcards/` 目录
+4. 保存到 `studies/$ARGUMENTS/flashcards/` 目录
 5. 使用模板 `_templates/FLASHCARD_DECK.md`
 
 **闪卡格式：**
@@ -265,7 +265,7 @@ projects/
 
 **将本次学习内容添加到间隔重复追踪：**
 
-1. 读取 `$ARGUMENTS/reviews/spaced-repetition.md`
+1. 读取 `studies/$ARGUMENTS/reviews/spaced-repetition.md`
 2. 添加新的复习条目
 3. 计算未来复习日期（基于艾宾浩斯遗忘曲线）
 4. 标记首次复习时间（20分钟后 / 次日）

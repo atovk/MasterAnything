@@ -30,7 +30,7 @@
 
 1. 分析本次会话中讨论的概念和创建的笔记
 2. 为每个知识点创建正面（问题）和反面（答案）
-3. 保存到对应学习项的 `flashcards/` 目录
+3. 保存到对应学习项的 `studies/[学习项]/flashcards/` 目录
 4. 使用模板 `_templates/FLASHCARD_DECK.md`
 
 **闪卡格式：**
@@ -49,7 +49,7 @@
 
 ### 3. 更新间隔重复计划
 
-1. 读取 `[学习项]/reviews/spaced-repetition.md`
+1. 读取 `studies/[学习项]/reviews/spaced-repetition.md`
 2. 添加本次学习的新概念到复习追踪表
 3. 计算基于艾宾浩斯遗忘曲线的复习日期：
    - R1: +1 天
@@ -61,7 +61,7 @@
 
 ### 4. 更新 progress.md
 
-在学习项的 `progress.md` 中追加本次记录：
+在学习项的 `studies/[学习项]/progress.md` 中追加本次记录：
 
 ```markdown
 ### YYYY-MM-DD

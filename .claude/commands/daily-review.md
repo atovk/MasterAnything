@@ -2,7 +2,7 @@
 
 基于艾宾浩斯遗忘曲线，检查 `$ARGUMENTS` 学习项中今日需要复习的内容，引导进行主动回忆练习，并更新复习追踪记录。
 
-如果 `$ARGUMENTS` 为空，则扫描所有学习项目录，汇总所有需要复习的内容。
+如果 `$ARGUMENTS` 为空，则扫描 `studies/` 目录下所有学习项目录，汇总所有需要复习的内容。
 
 ## 复习时间表标准
 
@@ -29,19 +29,19 @@
 ### 步骤 1: 扫描复习状态
 
 **读取文件：**
-1. `[学习项]/reviews/spaced-repetition.md` - 间隔重复追踪表
-2. `[学习项]/notes/*.md` - 所有笔记（检查复习追踪栏）
-3. `[学习项]/flashcards/*.md` - 闪卡集（检查掌握度）
+1. `studies/[学习项]/reviews/spaced-repetition.md` - 间隔重复追踪表
+2. `studies/[学习项]/notes/*.md` - 所有笔记（检查复习追踪栏）
+3. `studies/[学习项]/flashcards/*.md` - 闪卡集（检查掌握度）
 
 **如果 `reviews/` 目录不存在：**
 ```bash
-mkdir -p [学习项]/reviews
-cp _templates/SPACED_REPETITION.md [学习项]/reviews/spaced-repetition.md
+mkdir -p studies/[学习项]/reviews
+cp _templates/SPACED_REPETITION.md studies/[学习项]/reviews/spaced-repetition.md
 ```
 
 **如果 `flashcards/` 目录不存在：**
 ```bash
-mkdir -p [学习项]/flashcards
+mkdir -p studies/[学习项]/flashcards
 ```
 
 **显示复习概览：**
@@ -230,7 +230,7 @@ AI: ✅ 正确！
 
 ## 复习完成后更新 progress.md
 
-在学习项的 `progress.md` 中追加复习记录：
+在学习项的 `studies/[学习项]/progress.md` 中追加复习记录：
 
 ```markdown
 ### YYYY-MM-DD - 间隔复习
